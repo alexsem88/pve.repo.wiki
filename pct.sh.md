@@ -1,8 +1,8 @@
-Так как стандартная утилита pct в ProxMox работает в пределах одного хоста, я написал скрипт обертку над pct. 
+The standard pct utility working limited 1 host.
 
-Скрипт pct.sh используя pct умеет выводить список всех контейнеров кластера и подключаться к любому контейнеру с любой ноды кластера.
+Script pct.sh, using pct, show cluster container list and connects to any lxc from any node of the cluster.
 
-Опции:
- -h показать эту справку;
- -l вывести список контейнеров;
- -e <lxc_id> подключиться к контейнеру.
+Options:
+ -h show this help;
+ -l show container list;
+ -e <lxc_id> connects to lxc.
